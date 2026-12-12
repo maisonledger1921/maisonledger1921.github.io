@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Federal Job Cuts and Northern Virginia</title>
+<meta name="claude:search" content="A one-page research summary on what the 2025 federal workforce cuts did to unemployment and employment in five Northern Virginia localities. Readers see the finding, two event-study charts, key numbers with confidence intervals, caveats and a link to the full paper. Like an academic working-paper landing page.">
+<meta name="description" content="Undergraduate research by Marcos Gil Apaza (George Mason University): Northern Virginia unemployment rose 0.16 to 0.22 points after the 2025 federal job cuts and faded by mid-2026, but employment may not have recovered.">
+<meta property="og:title" content="What happened to Northern Virginia’s labor market after the 2025 federal job cuts?">
+<meta property="og:description" content="Unemployment rose and faded within about a year. Employment may not have recovered.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a working-paper landing page, calm and exact
+   IDEA the first page of a journal article, with its two key figures
+   PICTURE Figure 2 (unemployment) and Figure 3 (employment), side by side on wide screens
+   COLOUR/TYPE white, ink #14110f, ultramarine #1d2bd8, coral for the finding; Spectral + Inter
+   LAYOUT one reading column; figures break wide; numbers in a ruled row */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0e18);--ink:light-dark(#14110f,#ecebf2);--mute:light-dark(#575d66,#a7acb8);--rule:light-dark(#dfe1e6,#2a2d3c);--blue:light-dark(#1d2bd8,#9aa3ff);--red:light-dark(#a83f39,#f09a90);--card:light-dark(#f6f7fb,#151729)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--blue)}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(5vw,16px)}
+.wide{max-width:1180px;margin:0 auto;padding:0 max(5vw,16px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{padding:clamp(36px,6vw,72px) 0 28px;border-bottom:1px solid var(--rule)}
+.kicker{font-size:14px;color:var(--mute);margin:0 0 14px}
+h1{font:600 clamp(32px,5vw,48px)/1.08 Spectral,Georgia,serif;letter-spacing:-.015em;margin:0 0 18px;text-wrap:balance}
+.by{font-size:15px;color:var(--mute);margin:0}
+.by b{color:var(--ink);font-weight:600}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:8px;border:1px solid var(--blue);color:var(--blue);text-decoration:none;font-weight:600;font-size:15px}
+.btn.primary{background:var(--blue);color:var(--bg)}
+</style>
+<header><div class="wrap">
+<p class="kicker">Working paper · December 2026</p>
+<h1>What happened to Northern Virginia’s labor market after the 2025 federal job cuts?</h1>
+<p class="by"><b>Marcos Gil Apaza</b> · Undergraduate Researcher, Department of Economics, George Mason University</p>
+<div class="actions">
+<a class="btn primary" href="Gil-Apaza-2026-Federal-Job-Cuts-Northern-Virginia.pdf">Read the paper (PDF)</a>
+<a class="btn" href="observatory/">Explore the interactive version</a>
+</div>
+</div></header>
+
+<style>
+.lede{font:500 clamp(20px,2.4vw,24px)/1.45 Spectral,Georgia,serif;margin:32px 0 18px}
+.lede em{font-style:normal;color:var(--red)}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 12px;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);margin:26px 0 8px}
+.nums div{padding:14px 14px 14px 0}
+.nums b{display:block;font:600 24px/1.15 Spectral,Georgia,serif;white-space:nowrap}
+.nums span{font-size:14px;color:var(--mute);line-height:1.4;display:block;margin-top:4px}
+@media(max-width:640px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="wrap">
+<p class="lede">After the 2025 federal workforce cuts, unemployment in Northern Virginia rose <em>0.16 to 0.22 percentage points</em> more than in comparable Virginia localities, then faded by mid-2026. But the number of employed residents <em>may not have recovered</em>, which would mean many people stopped looking for work, retired or moved away rather than finding new jobs.</p>
+<div class="nums">
+<div><b>+0.16 to 0.22</b><span>Percentage-point rise in unemployment, 2,200 to 3,100 people</span></div>
+<div><b>+0.34</b><span>Peak gap, November 2025 to January 2026</span></div>
+<div><b>+0.23</b><span>Gap already present before the October 2025 shutdown</span></div>
+<div><b>−0.9%</b><span>Employed residents on average after the cuts (95% CI −1.6 to −0.2); less certain</span></div>
+</div>
+</section>
+
+<style>
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin:34px auto 10px}
+@media(max-width:860px){.figs{grid-template-columns:1fr}}
+figure{margin:0}
+figure img{width:100%;height:auto;display:block;border:1px solid var(--rule);border-radius:6px;background:#fff}
+figcaption{font-size:14px;color:var(--mute);line-height:1.5;margin-top:10px}
+figcaption b{color:var(--ink);font-weight:600}
+</style>
+<section class="wide"><div class="figs">
+<figure><img src="figures/fig2-event-study.png" alt="Event study of the unemployment-rate gap between Northern Virginia and six comparison localities, by quarter: near zero before 2025, rising after February 2025 to a peak of about 0.34 points in late 2025, and back near zero by mid-2026." width="1950" height="1020">
+<figcaption><b>Unemployment rose, then faded.</b> Gap in the unemployment rate between Northern Virginia and six comparison localities, by three-month period, relative to November 2024 to January 2025. Bars are 95% confidence intervals.</figcaption></figure>
+<figure><img src="figures/fig3-employment.png" alt="Event study of the gap in employed residents between Northern Virginia and six comparison localities, by quarter: noisy before 2025, falling from late summer 2025 to about 2 percent below by mid-2026 and not recovering." width="1950" height="1020">
+<figcaption><b>Employment may not have come back.</b> Same design, using 100 × the log of employed residents (roughly percent). This estimate is much less certain than the unemployment one; see the caveats below.</figcaption></figure>
+</div></section>
+
+<style>
+h2{font:600 26px/1.2 Spectral,Georgia,serif;margin:44px 0 12px}
+p{margin:0 0 14px}
+ul{padding-left:20px;margin:0 0 14px}
+li{margin-bottom:8px}
+</style>
+<section class="wrap">
+<h2>How the study works</h2>
+<p>I compare five Northern Virginia localities (Fairfax, Arlington, Alexandria, Loudoun and Prince William), where about one in eight employed residents works for the federal government, with six Virginia localities that have far fewer federal workers: Albemarle, Chesterfield, Henrico, James City and Roanoke counties and the city of Chesapeake. Using monthly Bureau of Labor Statistics county data from January 2023 to September 2026, a difference-in-differences design measures how much more Northern Virginia changed after February 2025.</p>
+<p>Because there are only 11 localities, the paper relies on a wild cluster bootstrap and randomization inference over all 462 ways to pick five “treated” localities; only one other choice gives a larger unemployment effect (p = .004). Synthetic difference-in-differences gives a similar answer (0.24 points), and a fake 2024 start date shows no effect.</p>
+
+<h2>What it means</h2>
+<p>The unemployment rate counts only people who are looking for work. It rose with the cuts and came back down within about a year. If the employment estimate holds, that recovery is partly an illusion: some people who lost work left the labor force or the region instead of finding new jobs. For local governments, that means watching employment and population figures, not only the unemployment rate.</p>
+
+<h2>Caveats</h2>
+<ul>
+<li>The employment result is much less certain than the unemployment result. County employment is estimated partly from where jobs are located, the gap appears mainly in 2026 data that the BLS will revise in spring 2027, employment was not moving in step before 2025, and the result disappears when each locality gets its own trend.</li>
+<li>Whether people moved away cannot be tested until the July 2026 population estimates are released in spring 2027.</li>
+<li>The comparison localities also lost federal jobs (about 10 to 12% in their metro areas), which makes the unemployment estimate conservative.</li>
+<li>County unemployment rates are model-based and revised every year; the 2025 revision alone moved Northern Virginia’s early-2025 rates by about a third of a point.</li>
+</ul>
+
+<h2>Data and replication</h2>
+<p>All data are public: BLS Local Area Unemployment Statistics, the Quarterly Census of Employment and Wages, Census Bureau population and American Community Survey estimates, and Virginia WARN layoff notices. A Python script rebuilds every number in the paper from the raw files, and a pre-analysis plan fixes how the estimates will be updated after the spring 2027 revision. Code and data are available from the author on request.</p>
+<p>I thank Robert M. McNab (Old Dominion University) for comments on an earlier draft.</p>
+</section>
+
+<style>
+footer{border-top:1px solid var(--rule);margin-top:44px;padding:24px 0 48px;font-size:15px;color:var(--mute)}
+footer b{color:var(--ink)}
+</style>
+<footer><div class="wrap">
+<p><b>Contact:</b> Marcos Gil Apaza · 1marcosgil1@gmail.com</p>
+<p>Suggested citation: Gil Apaza, M. (2026). <i>What happened to Northern Virginia’s labor market after the 2025 federal job cuts?</i> Working paper, Department of Economics, George Mason University.</p>
+</div></footer>
+
+</body>
+</html>
